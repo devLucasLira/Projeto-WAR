@@ -1,2 +1,2 @@
-# Projeto-WAR.C
-Desenvolvendo em C, o classico jogo WAR
+# Projeto-WAR.
+## Desenvolvendo em C, o classico jogo WAR
